@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Live Character Counter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+<section class="card" aria-labelledby="title">
+<h1 id="title">Live Character Counter</h1>
+
+
+<p class="subtitle">Type your message. Remaining characters update live. Limit: <strong id="limitLabel">100</strong></p>
+
+
+<div class="editor">
+<label for="message" class="sr-only">Message textarea (max 100 characters)</label>
+<textarea id="message" name="message" rows="6" placeholder="Start typing..." aria-describedby="status" data-max="100"></textarea>
+
+
+<div class="status" id="status" aria-live="polite">
+<div class="left">
+<div class="counter">Characters left: <span id="remaining">100</span></div>
+<div class="hint">Tip: Paste is trimmed to the limit.</div>
+</div>
+<div class="right">
+<div class="progress-wrap" aria-hidden="true">
+<div class="progress" id="progress"></div>
+</div>
+</div>
+</div>
+
+
+<div class="actions">
+<button id="clearBtn" type="button">Clear</button>
+<div class="char-used">Used: <span id="used">0</span>/<span id="max">100</span></div>
+</div>
+</div>
+
+
+<footer class="footer-note">
+<small>Bonus: color changes green → orange → red as you approach the limit.</small>
+</footer>
+</section>
+</main>
+
+
+<script src="style.js"></script>
+</body>
+</html>

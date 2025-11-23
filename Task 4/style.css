@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #d0e4ff, #ffd6e8);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 390px;
+    padding: 32px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15),
+                inset 0 0 20px rgba(255,255,255,0.4);
+    border: 1px solid rgba(255,255,255,0.4);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 22px;
+    font-size: 28px;
+    letter-spacing: 1px;
+    font-weight: 600;
+    color: #2a2a2a;
+}
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+label {
+    font-size: 15px;
+    font-weight: 500;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-top: 6px;
+    border: 2px solid rgba(255,255,255,0.6);
+    border-radius: 12px;
+    background: rgba(255,255,255,0.65);
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input:focus {
+    background: #a22f2f;
+    border-color: #201839;
+    box-shadow: 0 0 8px rgba(127,87,255,0.4);
+}
+
+.error {
+    color: #e60000;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+input.valid {
+    border-color: #27ae60;
+    box-shadow: 0 0 8px rgba(39,174,96,0.45);
+}
+
+input.invalid {
+    border-color: #e00000;
+    box-shadow: 0 0 8px rgba(224,0,0,0.35);
+}
+
+.btn {
+    width: 100%;
+    padding: 13px;
+    background: linear-gradient(135deg, #3b3f7d, #a45cff);
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s ease, transform 0.2s ease;
+    letter-spacing: 0.5px;
+}
+
+.btn:hover {
+    transform: scale(1.045);
+    box-shadow: 0 8px 20px rgba(130,70,255,0.4);
+}

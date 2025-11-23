@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Product Filter</title>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Product Filter</h2>
+
+        <input type="text" id="searchInput" placeholder="Search products">
+
+        <div class="btn-group">
+            <button class="filter-btn" data-category="all">All</button>
+            <button class="filter-btn" data-category="electronics">Electronics</button>
+            <button class="filter-btn" data-category="clothing">Clothing</button>
+        </div>
+
+        <ul id="productList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

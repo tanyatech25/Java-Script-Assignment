@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #d8e8ff, #f4f7ff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+
+.container {
+    width: 480px;
+    padding: 35px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(18px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.15);
+    border: 1px solid rgba(255,255,255,0.5);
+    animation: fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+    text-align: center;
+    font-size: 30px;
+    color: #2e2e48;
+    font-weight: 700;
+    margin-bottom: 25px;
+    letter-spacing: 0.5px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 25px;
+    font-size: 15px;
+    border-radius: 12px;
+    border: 2px solid #d4d4e7;
+    background: #fafaff;
+    transition: 0.25s ease;
+}
+
+#searchInput:focus {
+    background: #fff;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99,102,241,0.25);
+}
+
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 28px;
+}
+
+.filter-btn {
+    padding: 10px 20px;
+    background: #6366f1;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.25s ease;
+}
+
+.filter-btn:hover {
+    background: #4f46e5;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(99,102,241,0.32);
+}
+
+
+ul {
+    list-style: none;
+}
+
+li {
+    padding: 15px 18px;
+    background: white;
+    border-radius: 14px;
+    border: 1.5px solid #e3e3ee;
+    margin-bottom: 14px;
+    font-size: 15px;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+li:hover {
+    border-color: #c7c7ff;
+    box-shadow: 0 6px 14px rgba(99,102,241,0.25);
+    transform: translateY(-2px);
+}
